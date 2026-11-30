@@ -3,7 +3,9 @@ title: "Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carl
 permalink: /publication/log-linear-kernel-cluster-distillation/
 venue: "SIGGRAPH Asia 2026"
 publication_status: accepted
-featured: true
+header:
+  teaser: log-linear-denoising.png
+  teaser_alt: "Bistro street scene comparing the noisy input, our denoised result, the reference, and kernel archetypes."
 authors: >-
   Ye Yuan, Zijuan Yuan, **Junyuan He**, Ziren Wang, Changyun Zhi,
   Chenxi Zhou, Boshan Liu, Yanwen Guo, Jie Guo

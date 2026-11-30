@@ -74,6 +74,46 @@
   }
 }
 
+.publication-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1.25em 0;
+
+  @include breakpoint($medium) {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5em;
+  }
+
+  & + & {
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  &__teaser {
+    display: block;
+
+    @include breakpoint($medium) {
+      flex: 0 0 28%;
+      max-width: 16rem;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .archive__item-title {
+    margin: 0 0 0.35em;
+  }
+
+  p {
+    margin: 0 0 0.35em;
+  }
+}
+
 .archive__item:hover {
   .archive__item-teaser {
     box-shadow: 0 0 10px rgba(#000, 0.25);
