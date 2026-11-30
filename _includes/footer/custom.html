@@ -1,3 +1,5 @@
 <!-- start custom footer snippets -->
-<a href="/sitemap/">Sitemap</a>
+{% assign sitemap_url = '/sitemap/' %}
+{% if page.lang == 'zh-CN' %}{% assign sitemap_url = '/zh/sitemap/' %}{% endif %}
+<a href="{{ sitemap_url | relative_url }}">{{ ui.sitemap_label }}</a>
 <!-- end custom footer snippets -->

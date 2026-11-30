@@ -1,0 +1,11 @@
+{% assign locale = page.lang | default: site.locale %}
+{% for post in site.posts %}
+  {% assign year = post.date | date: '%Y' %}
+  {% if year != written_year %}
+    <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
+    {% assign written_year = year %}
+  {% endif %}
+  {% include archive-single.html %}
+{% else %}
+  <p>{{ site.data.ui-text[locale].no_posts }}</p>
+{% endfor %}

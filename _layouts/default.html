@@ -3,9 +3,13 @@ layout: compress
 ---
 
 {% include base_path %}
+{% assign locale = page.lang | default: site.locale %}
+{% assign ui = site.data.ui-text[locale] %}
+{% assign english_url = page.translation_of | default: page.url %}
+{% assign chinese_page = site.pages | where: "translation_of", english_url | first %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ locale }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}

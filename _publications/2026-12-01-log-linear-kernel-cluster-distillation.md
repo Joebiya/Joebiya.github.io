@@ -11,8 +11,10 @@ authors: >-
   Chenxi Zhou, Boshan Liu, Yanwen Guo, Jie Guo
 links:
   - label: ACM Digital Library
+    label_zh: ACM 数字图书馆
     url: https://dl.acm.org/doi/10.1145/3829340.3842233
   - label: Project page and demo
+    label_zh: 项目主页与演示
     url: https://yy6768.github.io/LLKCD/
 description: "A lightweight neural Monte Carlo denoiser for real-time path tracing."
 excerpt_separator: ""

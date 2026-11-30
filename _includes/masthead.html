@@ -1,24 +1,33 @@
-{% include base_path %}
-
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav" aria-label="Main navigation">
-        <button type="button" aria-label="More navigation links" aria-controls="more-links"><span class="navicon"></span></button>
+      <nav id="site-nav" class="greedy-nav" aria-label="{{ ui.main_navigation }}">
+        <button type="button" aria-label="{{ ui.more_navigation }}" aria-controls="more-links"><span class="navicon"></span></button>
         <ul class="visible-links">
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
+            {% assign url = link.url %}
+            {% assign title = link.title %}
+            {% if page.lang == 'zh-CN' %}
+              {% assign translated = site.pages | where: "translation_of", link.url | first %}
+              {% if translated %}
+                {% assign url = translated.url %}
+                {% assign title = link.title_zh | default: translated.title %}
+              {% endif %}
             {% endif %}
             <li class="masthead__menu-item{% if link.url == '/' %} masthead__menu-item--lg{% endif %}">
-              <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+              <a href="{{ url | relative_url }}"{% if page.url == url %} aria-current="page"{% endif %}>{{ title | escape }}</a>
             </li>
           {% endfor %}
         </ul>
         <ul id="more-links" class="hidden-links hidden"></ul>
       </nav>
+      {% if page.lang == 'zh-CN' %}
+        <a class="masthead__language" href="{{ english_url | relative_url }}" lang="en" hreflang="en"><i class="fas fa-globe" aria-hidden="true"></i> English</a>
+      {% elsif chinese_page %}
+        <a class="masthead__language" href="{{ chinese_page.url | relative_url }}" lang="zh-CN" hreflang="zh-CN"><i class="fas fa-globe" aria-hidden="true"></i> 中文</a>
+      {% else %}
+        <a class="masthead__language" href="{{ '/zh/' | relative_url }}" lang="zh-CN" hreflang="zh-CN"><i class="fas fa-globe" aria-hidden="true"></i> 中文首页</a>
+      {% endif %}
     </div>
   </div>
 </div>

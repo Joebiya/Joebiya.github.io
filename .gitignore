@@ -2,8 +2,9 @@
 _site/
 .sass-cache/
 
-# Ignore the directory for local files during development
+# Local development files and repository instructions
 local/
+/AGENTS.md
 
 # Ignore the Gemfile that is generated
 Gemfile.lock

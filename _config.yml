@@ -13,6 +13,7 @@ title                    : "Joebiya"
 title_separator          : "-"
 name                     : &name "Joebiya"
 description              : &description "Joebiya is a master's student at Nanjing University interested in real-time rendering, post-processing techniques, NVIDIA DLSS, machine learning, and video quality metrics for real-time rendering."
+description_zh           : "Joebiya 是南京大学计算机学院硕士研究生，研究兴趣包括实时渲染、后处理技术、NVIDIA DLSS、机器学习和实时渲染的视频质量评价。"
 url                      : https://joebiya.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Joebiya/Joebiya.github.io"
@@ -26,8 +27,11 @@ author:
   name             : "Joebiya"
   pronouns         : # example: "she/her"  
   bio              : "Master's student, School of Computer Science, Nanjing University"
+  bio_zh           : "南京大学计算机学院硕士研究生"
   location         : "Nanjing, China"
+  location_zh      : "中国南京"
   employer         : "Nanjing University"
+  employer_zh      : "南京大学"
   uri              : # URL
   email            : "joebiya0503@gmail.com"
 
@@ -248,6 +252,12 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Chinese counterparts of the English pages and collection entries
+  - scope:
+      path: "_pages/zh"
+      type: pages
+    values:
+      lang: zh-CN
   # _teaching
   - scope:
       path: ""

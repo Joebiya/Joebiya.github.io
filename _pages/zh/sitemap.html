@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "网站地图"
+permalink: /zh/sitemap/
+translation_of: /sitemap/
+---
+
+<p>这里列出了本站的中文页面。完整的网址列表可见 <a href="{{ '/sitemap.xml' | relative_url }}">XML 网站地图</a>。</p>
+<ul>
+  {% assign chinese_pages = site.pages | where: "lang", "zh-CN" | sort: "url" %}
+  {% for entry in chinese_pages %}
+    {% unless entry.sitemap == false %}
+      <li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>
+    {% endunless %}
+  {% endfor %}
+</ul>

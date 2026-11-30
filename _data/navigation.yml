@@ -6,16 +6,21 @@
 
 main:
   - title: "Home"
+    title_zh: "首页"
     url: /
 
   - title: "Publications"
+    title_zh: "论文"
     url: /publications/
 
   - title: "Internships"
+    title_zh: "实习"
     url: /internships/
 
   - title: "Blog"
+    title_zh: "博客"
     url: /blog/
 
   - title: "Fun"
+    title_zh: "趣味"
     url: /fun/
