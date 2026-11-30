@@ -1,0 +1,33 @@
+{% assign locale = page.lang | default: site.locale %}
+{% assign labels = site.data.ui-text[locale].games %}
+{% assign library = site.data.game_library %}
+{% assign updated = site.data.steam_stats.updated_at %}
+<main class="game-page" id="main">
+  <section class="game-library" aria-labelledby="games-title">
+    <input class="visually-hidden" type="radio" name="game-view" id="games-list" checked aria-label="{{ labels.list }}">
+    <input class="visually-hidden" type="radio" name="game-view" id="games-grid" aria-label="{{ labels.grid }}">
+    <header class="game-library__header">
+      <h1 id="games-title">{{ labels.title }}</h1>
+      <div class="game-library__views">
+        <label for="games-list" title="{{ labels.list }}"><i class="fas fa-list" aria-hidden="true"></i><span>{{ labels.list }}</span></label>
+        <label for="games-grid" title="{{ labels.grid }}"><i class="fas fa-th-large" aria-hidden="true"></i><span>{{ labels.grid }}</span></label>
+      </div>
+    </header>
+    <div class="game-library__columns" aria-hidden="true">
+      <span>{{ labels.featured }} <b>{{ library.featured.size }}</b></span>
+      <span>{{ labels.total }}</span><span>{{ labels.recent }}</span><span>{{ labels.achievements }}</span>
+    </div>
+    <ul class="game-library__games" aria-label="{{ labels.featured }}">
+      {% for game in library.featured %}{% include game-row.html %}{% endfor %}
+    </ul>
+    {% if library.more.size > 0 %}
+      <details class="game-library__more">
+        <summary>{{ labels.more }} <b>{{ library.more.size }}</b><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+        <ul class="game-library__games" aria-label="{{ labels.more }}">
+          {% for game in library.more %}{% include game-row.html %}{% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+    <p class="game-library__date">{{ labels.updated }} <time datetime="{{ updated | escape }}" title="{{ updated | escape }}">{{ updated | slice: 0, 10 }}</time></p>
+  </section>
+</main>

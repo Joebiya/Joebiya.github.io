@@ -1,0 +1,142 @@
+featured:
+  - id: 4115450
+    localized_cover: true
+    en: "Phantom Blade Zero"
+    zh: "影之刃零"
+  - id: 2358720
+    localized_cover: true
+    en: "Black Myth: Wukong"
+    zh: "黑神话：悟空"
+  - id: 814380
+    en: "Sekiro: Shadows Die Twice"
+    zh: "只狼：影逝二度"
+  - id: 1245620
+    en: "ELDEN RING"
+    zh: "艾尔登法环"
+  - id: 1593500
+    en: "God of War"
+    zh: "战神（2018）"
+    source: shared
+    hours: 48.3  # Local Steam client, 2,898 minutes on 2026-11-30.
+  - id: 2322010
+    en: "God of War Ragnarök"
+    zh: "战神：诸神黄昏"
+  - id: 3513350
+    en: "Wuthering Waves"
+    zh: "鸣潮"
+    source: external
+  - id: 1551360
+    en: "Forza Horizon 5"
+    zh: "极限竞速：地平线 5"
+  - id: 292030
+    localized_cover: true
+    en: "The Witcher 3: Wild Hunt"
+    zh: "巫师 3：狂猎"
+  - id: 1243830
+    en: "Overcooked! All You Can Eat"
+    zh: "胡闹厨房：全都好吃"
+  - id: 728880
+    localized_cover: true
+    en: "Overcooked! 2"
+    zh: "胡闹厨房 2"
+  - id: 880940
+    en: "Pummel Party"
+    zh: "揍击派对"
+
+more:
+  - id: 1644960
+    en: "NBA 2K22"
+  - id: 1174180
+    en: "Red Dead Redemption 2"
+    zh: "荒野大镖客：救赎 2"
+  - id: 1426210
+    localized_cover: true
+    en: "It Takes Two"
+    zh: "双人成行"
+  - id: 289070
+    en: "Sid Meier’s Civilization® VI"
+    zh: "文明 VI"
+  - id: 1293830
+    localized_cover: true
+    en: "Forza Horizon 4"
+    zh: "极限竞速：地平线 4"
+  - id: 271590
+    en: "Grand Theft Auto V Legacy"
+    zh: "侠盗猎车手 V 传承版"
+  - id: 2001120
+    en: "Split Fiction"
+    zh: "双影奇境"
+  - id: 2483190
+    en: "Forza Horizon 6"
+    zh: "极限竞速：地平线 6"
+  - id: 477160
+    localized_cover: true
+    en: "Human Fall Flat"
+    zh: "人类一败涂地"
+  - id: 349040
+    en: "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4"
+    zh: "火影忍者疾风传：究极忍者风暴 4"
+  - id: 3527290
+    en: "PEAK"
+  - id: 2644470
+    en: "PICO PARK 2"
+  - id: 3240220
+    localized_cover: true
+    en: "Grand Theft Auto V Enhanced"
+    zh: "侠盗猎车手 V 增强版"
+  - id: 4164310
+    en: "这是谐音梗"
+  - id: 386940
+    en: "Ultimate Chicken Horse"
+    zh: "超级鸡马"
+  - id: 1057090
+    en: "Ori and the Will of the Wisps"
+    zh: "奥日与萤火意志"
+  - id: 812140
+    localized_cover: true
+    en: "Assassin's Creed® Odyssey"
+    zh: "刺客信条：奥德赛"
+  - id: 1509960
+    en: "PICO PARK"
+    steam_achievements: false
+  - id: 413150
+    en: "Stardew Valley"
+    zh: "星露谷物语"
+  - id: 1071870
+    localized_cover: true
+    en: "Biped"
+    zh: "只只大冒险"
+  - id: 588650
+    en: "Dead Cells"
+    zh: "死亡细胞"
+  - id: 4656000
+    en: "BOMBANANA!"
+  - id: 203160
+    en: "Tomb Raider Game of the Year"
+    zh: "古墓丽影"
+  - id: 1091500
+    localized_cover: true
+    en: "Cyberpunk 2077"
+    zh: "赛博朋克 2077"
+  - id: 255710
+    localized_cover: true
+    en: "Cities: Skylines"
+    zh: "城市：天际线"
+  - id: 1332010
+    en: "Stray"
+    zh: "迷失"
+  - id: 673750
+    en: "Super Bunny Man"
+    zh: "超级兔子人"
+  - id: 990080
+    en: "Hogwarts Legacy"
+    zh: "霍格沃茨之遗"
+  - id: 367520
+    en: "Hollow Knight"
+    zh: "空洞骑士"
+  - id: 550
+    en: "Left 4 Dead 2"
+    zh: "求生之路 2"
+  - id: 1568590
+    en: "Goose Goose Duck"
+    zh: "鹅鸭杀"

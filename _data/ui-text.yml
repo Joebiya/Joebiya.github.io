@@ -3,6 +3,21 @@
 # English (default)
 # -----------------
 en: &DEFAULT_EN
+  games:
+    title: "My games"
+    featured: "Favorites"
+    total: "Total playtime"
+    recent: "Last 2 weeks"
+    achievements: "Achievements"
+    list: "List"
+    grid: "Cover wall"
+    more: "More games"
+    updated: "Stats as of"
+    unknown: "No data"
+    complete: "All achievements unlocked"
+    shared: "Family Sharing"
+    local_hours: "Playtime recorded by the local Steam client"
+    external: "Played outside Steam"
   main_navigation            : "Main navigation"
   more_navigation            : "More navigation links"
   follow_button              : "Follow"
@@ -284,6 +299,21 @@ it-IT:
 # Chinese (simplified)
 # -----------------
 zh: &DEFAULT_ZH
+  games:
+    title: "我的游戏"
+    featured: "精选游戏"
+    total: "总时长"
+    recent: "近两周"
+    achievements: "成就"
+    list: "列表"
+    grid: "封面墙"
+    more: "更多游戏"
+    updated: "数据截至"
+    unknown: "暂无数据"
+    complete: "全成就"
+    shared: "家庭共享"
+    local_hours: "时长来源：本机 Steam 客户端"
+    external: "非 Steam 游玩"
   main_navigation            : "主导航"
   more_navigation            : "更多导航链接"
   follow_button              : "关注"

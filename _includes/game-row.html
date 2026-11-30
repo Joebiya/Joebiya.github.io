@@ -1,0 +1,29 @@
+{% assign name = game.en %}
+{% if locale == 'zh-CN' %}{% assign name = game.zh | default: game.en %}{% endif %}
+{% assign appid = game.id | append: '' %}
+{% assign stats = site.data.steam_stats.games[appid] | default: game %}
+{% assign hours = stats.hours | default: game.hours %}
+{% assign complete = false %}
+{% if stats.achievements > 0 and stats.unlocked == stats.achievements %}{% assign complete = true %}{% endif %}
+{% capture cover %}/images/games/{{ game.id }}{% if locale == 'zh-CN' and game.localized_cover %}-zh{% endif %}.webp{% endcapture %}
+<li class="game-row{% if complete %} game-row--complete{% endif %}">
+  <img class="game-row__cover" src="{{ cover | relative_url }}" width="460" height="215" alt="" loading="lazy">
+  <span class="game-row__name">{{ name | escape }}{% if game.source %} <small>{{ labels[game.source] }}</small>{% endif %}</span>
+  <span class="game-row__total"{% if game.source == 'shared' and stats.hours == nil and game.hours %} title="{{ labels.local_hours }}"{% endif %}>
+    <span class="game-row__label">{{ labels.total }}</span>
+    {% if hours != nil %}{{ hours }}<small> h</small>{% else %}<abbr title="{{ labels.unknown }}">—</abbr>{% endif %}
+  </span>
+  <span class="game-row__recent">
+    <span class="game-row__label">{{ labels.recent }}</span>
+    {% if stats.recent != nil %}{{ stats.recent }}<small> h</small>{% else %}<abbr title="{{ labels.unknown }}">—</abbr>{% endif %}
+  </span>
+  {% if stats.achievements > 0 %}
+    <progress class="game-row__progress" value="{{ stats.unlocked }}" max="{{ stats.achievements }}" aria-label="{{ name | escape }} · {{ labels.achievements }}"></progress>
+    {% if game.source == 'external' %}<span class="game-row__achievements">{% else %}<a class="game-row__achievements" href="https://steamcommunity.com/id/Joebiya/achievements/{{ game.id }}" aria-label="{{ name | escape }} · {{ labels.achievements }} {{ stats.unlocked }} / {{ stats.achievements }}">{% endif %}
+      {% if complete %}<i class="fas fa-medal" aria-hidden="true" title="{{ labels.complete }}"></i>{% endif %}
+      <span>{{ stats.unlocked }} <small>/ {{ stats.achievements }}</small></span>
+    {% if game.source == 'external' %}</span>{% else %}</a>{% endif %}
+  {% else %}
+    <span class="game-row__achievements"><abbr title="{{ labels.achievements }} · {{ labels.unknown }}">—</abbr></span>
+  {% endif %}
+</li>
