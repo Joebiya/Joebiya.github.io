@@ -88,7 +88,6 @@
 }
 
 .game-row {
-  --game-bar: var(--game-accent);
   grid-template-areas: "cover name name award" "cover total recent award" "cover progress progress award";
   align-content: center;
   row-gap: 0.2rem;
@@ -118,6 +117,11 @@
   &__total, &__recent { font-size: 0.92rem; small { font-size: 0.75em; } }
   &__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   &__progress {
+    --game-bar: #3686b6;
+    &--quarter { --game-bar: #238b83; }
+    &--mid { --game-bar: #689138; }
+    &--high { --game-bar: #cf7532; }
+    &--complete { --game-bar: #bf901e; }
     grid-area: progress;
     align-self: start;
     display: block;

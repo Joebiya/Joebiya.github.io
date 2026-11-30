@@ -4,9 +4,23 @@
 {% assign stats = site.data.steam_stats.games[appid] | default: game %}
 {% assign hours = stats.hours | default: game.hours %}
 {% assign complete = false %}
-{% if stats.achievements > 0 and stats.unlocked == stats.achievements %}{% assign complete = true %}{% endif %}
+{% assign completion = -1 %}
+{% assign tier = 'low' %}
+{% if stats.achievements > 0 and stats.unlocked != nil %}
+  {% assign completion = stats.unlocked | times: 100.0 | divided_by: stats.achievements %}
+  {% if completion == 100 %}
+    {% assign complete = true %}
+    {% assign tier = 'complete' %}
+  {% elsif completion >= 75 %}
+    {% assign tier = 'high' %}
+  {% elsif completion >= 50 %}
+    {% assign tier = 'mid' %}
+  {% elsif completion >= 25 %}
+    {% assign tier = 'quarter' %}
+  {% endif %}
+{% endif %}
 {% capture cover %}/images/games/{{ game.id }}{% if locale == 'zh-CN' and game.localized_cover %}-zh{% endif %}.webp{% endcapture %}
-<li class="game-row{% if complete %} game-row--complete{% endif %}">
+<li class="game-row{% if complete %} game-row--complete{% endif %}" data-completion="{{ completion }}" data-recent="{{ stats.recent | default: -1 }}" data-hours="{{ hours | default: -1 }}">
   <img class="game-row__cover" src="{{ cover | relative_url }}" width="460" height="215" alt="" loading="lazy">
   <span class="game-row__name">{{ name | escape }}{% if game.source == 'external' %} <small>{{ labels.external }}</small>{% endif %}</span>
   <span class="game-row__total"{% if game.source == 'shared' and stats.hours == nil and game.hours %} title="{{ labels.local_hours }}"{% endif %}>
@@ -17,8 +31,8 @@
     <span class="game-row__label">{{ labels.recent }}</span>
     {% if stats.recent != nil %}{{ stats.recent }}<small> h</small>{% else %}<abbr title="{{ labels.unknown }}">—</abbr>{% endif %}
   </span>
-  {% if stats.achievements > 0 %}
-    <progress class="game-row__progress" value="{{ stats.unlocked }}" max="{{ stats.achievements }}" aria-label="{{ name | escape }} · {{ labels.achievements }}"></progress>
+  {% if completion >= 0 %}
+    <progress class="game-row__progress game-row__progress--{{ tier }}" value="{{ stats.unlocked }}" max="{{ stats.achievements }}" aria-label="{{ name | escape }} · {{ labels.achievements }}"></progress>
     {% if game.source == 'external' %}<span class="game-row__achievements">{% else %}<a class="game-row__achievements" href="https://steamcommunity.com/id/Joebiya/achievements/{{ game.id }}" aria-label="{{ name | escape }} · {{ labels.achievements }} {{ stats.unlocked }} / {{ stats.achievements }}">{% endif %}
       {% if complete %}<i class="fas fa-medal" aria-hidden="true" title="{{ labels.complete }}"></i>{% endif %}
       <span>{{ stats.unlocked }} <small>/ {{ stats.achievements }}</small></span>

@@ -31,3 +31,14 @@
     <p class="game-library__date">{{ labels.updated }} <time datetime="{{ updated | escape }}" title="{{ updated | escape }}">{{ updated | slice: 0, 10 }}</time></p>
   </section>
 </main>
+<script>
+  document.querySelectorAll('.game-library__games').forEach(list => {
+    const rows = Array.from(list.children);
+    rows.sort((a, b) =>
+      b.dataset.completion - a.dataset.completion ||
+      b.dataset.recent - a.dataset.recent ||
+      b.dataset.hours - a.dataset.hours
+    );
+    list.append(...rows);
+  });
+</script>
