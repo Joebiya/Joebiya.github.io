@@ -8,7 +8,7 @@
 {% capture cover %}/images/games/{{ game.id }}{% if locale == 'zh-CN' and game.localized_cover %}-zh{% endif %}.webp{% endcapture %}
 <li class="game-row{% if complete %} game-row--complete{% endif %}">
   <img class="game-row__cover" src="{{ cover | relative_url }}" width="460" height="215" alt="" loading="lazy">
-  <span class="game-row__name">{{ name | escape }}{% if game.source %} <small>{{ labels[game.source] }}</small>{% endif %}</span>
+  <span class="game-row__name">{{ name | escape }}{% if game.source == 'external' %} <small>{{ labels.external }}</small>{% endif %}</span>
   <span class="game-row__total"{% if game.source == 'shared' and stats.hours == nil and game.hours %} title="{{ labels.local_hours }}"{% endif %}>
     <span class="game-row__label">{{ labels.total }}</span>
     {% if hours != nil %}{{ hours }}<small> h</small>{% else %}<abbr title="{{ labels.unknown }}">—</abbr>{% endif %}
