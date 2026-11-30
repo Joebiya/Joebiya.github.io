@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Joebiya's Blog"
+title                    : "Joebiya"
 title_separator          : "-"
 name                     : &name "Joebiya"
-description              : &description "personal description"
+description              : &description "Joebiya is a master's student at Nanjing University's School of Computer Science researching real-time rendering, Monte Carlo denoising, super-resolution, and frame interpolation."
 url                      : https://joebiya.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Joebiya/Joebiya.github.io"
@@ -25,8 +25,8 @@ author:
   avatar           : "Rin.png"
   name             : "Joebiya"
   pronouns         : # example: "she/her"  
-  bio              : "Undergraduate Student at Kuang Yaming Honors School, Nanjing University, China"
-  location         : "Nanjing China"
+  bio              : "Master's student, School of Computer Science, Nanjing University"
+  location         : "Nanjing, China"
   employer         : "Nanjing University"
   uri              : # URL
   email            : "18925427959@163.com" 
@@ -35,7 +35,7 @@ author:
   arxiv            : # URL - Update with the correct link to your profile
   # googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   impactstory      : # URL
-  # orcid            : "http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0002-2521-4040"
   semantic         : # URL
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
@@ -165,6 +165,7 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - "_publications/*-paper-title-number-*.md"
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor

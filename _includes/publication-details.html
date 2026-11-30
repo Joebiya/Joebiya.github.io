@@ -1,0 +1,7 @@
+{{ include.publication.authors | markdownify }}
+<p><strong>Accepted at {{ include.publication.venue | escape }}</strong></p>
+<p>
+  {% for link in include.publication.links %}
+    <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</p>

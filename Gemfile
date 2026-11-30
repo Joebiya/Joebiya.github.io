@@ -10,3 +10,5 @@ group :jekyll_plugins do
 end
 
 gem 'github-pages'
+# Octokit needs this separate middleware with Faraday 2.
+gem 'faraday-retry', require: false
