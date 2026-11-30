@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Joebiya"
 title_separator          : "-"
 name                     : &name "Joebiya"
-description              : &description "Joebiya is a master's student at Nanjing University's School of Computer Science researching real-time rendering, Monte Carlo denoising, super-resolution, and frame interpolation."
+description              : &description "Joebiya is a master's student at Nanjing University interested in real-time rendering, post-processing techniques, NVIDIA DLSS, machine learning, and video quality metrics for real-time rendering."
 url                      : https://joebiya.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Joebiya/Joebiya.github.io"
@@ -22,7 +22,7 @@ repository               : "Joebiya/Joebiya.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Rin.png"
+  avatar           : "rin-avatar.png"
   name             : "Joebiya"
   pronouns         : # example: "she/her"  
   bio              : "Master's student, School of Computer Science, Nanjing University"

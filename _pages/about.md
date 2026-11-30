@@ -10,7 +10,9 @@ redirect_from:
   - /resume/
 ---
 
-I'm Joebiya, a master's student at Nanjing University. I study real-time rendering, with a focus on Monte Carlo denoising, super-resolution, and frame interpolation.
+I'm Joebiya, a master's student in the School of Computer Science at Nanjing University.
+
+My research interests include real-time rendering, post-processing techniques, NVIDIA DLSS, machine learning, and video quality metrics for real-time rendering.
 
 ## Education
 
