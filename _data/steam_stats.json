@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T05:39:53+08:00",
+  "updated_at": "2026-12-04T09:08:26+08:00",
   "games": {
     "4115450": {
       "hours": 46,
-      "recent": 19.6,
+      "recent": 17.1,
       "unlocked": 66,
       "achievements": 66
     },
@@ -190,8 +190,8 @@
       "achievements": 15
     },
     "588650": {
-      "hours": 3.1,
-      "recent": 0,
+      "hours": 3.2,
+      "recent": 0.1,
       "unlocked": 17,
       "achievements": 121
     },
