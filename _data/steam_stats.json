@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T09:08:26+08:00",
+  "updated_at": "2026-12-05T15:51:30+08:00",
   "games": {
     "4115450": {
-      "hours": 46,
-      "recent": 17.1,
+      "hours": 47.4,
+      "recent": 15,
       "unlocked": 66,
       "achievements": 66
     },
@@ -30,9 +30,9 @@
       "achievements": 37
     },
     "2322010": {
-      "hours": 83.1,
-      "recent": 0,
-      "unlocked": 43,
+      "hours": 84.7,
+      "recent": 1.5,
+      "unlocked": 45,
       "achievements": 48
     },
     "4656000": {
@@ -114,8 +114,8 @@
       "achievements": 20
     },
     "2483190": {
-      "hours": 19.3,
-      "recent": 0,
+      "hours": 19.7,
+      "recent": 0.5,
       "unlocked": 23,
       "achievements": 57
     },
